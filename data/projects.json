@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-21T11:05:40.112Z",
+  "projects": [
+    {
+      "name": "fizik-3d-ak-ll--ev",
+      "description": "",
+      "url": "https://github.com/nehirkoca1234-wq/fizik-3d-ak-ll--ev",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "updatedAt": "2026-12-20T15:58:36Z",
+      "stars": 0
+    },
+    {
+      "name": "3d-house-systems",
+      "description": "",
+      "url": "https://github.com/nehirkoca1234-wq/3d-house-systems",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "updatedAt": "2026-12-20T13:14:53Z",
+      "stars": 0
+    },
+    {
+      "name": "seating-plan-tr",
+      "description": "",
+      "url": "https://github.com/nehirkoca1234-wq/seating-plan-tr",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2026-12-20T13:12:57Z",
+      "stars": 0
+    },
+    {
+      "name": "lab-density-py",
+      "description": "",
+      "url": "https://github.com/nehirkoca1234-wq/lab-density-py",
+      "homepage": null,
+      "language": "Python",
+      "topics": [],
+      "updatedAt": "2026-12-20T12:54:57Z",
+      "stars": 0
+    },
+    {
+      "name": "gravity-calculator",
+      "description": "MAKU Physics I Laboratory (1st Year — Midterm Project)",
+      "url": "https://github.com/nehirkoca1234-wq/gravity-calculator",
+      "homepage": null,
+      "language": "HTML",
+      "topics": [
+        "physics"
+      ],
+      "updatedAt": "2026-12-20T12:47:31Z",
+      "stars": 0
+    },
+    {
+      "name": "nehirkoca1234-wq",
+      "description": "",
+      "url": "https://github.com/nehirkoca1234-wq/nehirkoca1234-wq",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "updatedAt": "2026-12-20T12:31:45Z",
+      "stars": 0
+    },
+    {
+      "name": "spaceapps2026",
+      "description": "2026 SpaceApps competition at Denizli.",
+      "url": "https://github.com/nehirkoca1234-wq/spaceapps2026",
+      "homepage": null,
+      "language": null,
+      "topics": [],
+      "updatedAt": "2026-12-02T20:27:32Z",
+      "stars": 0
+    }
+  ]
+}
